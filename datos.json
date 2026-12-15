@@ -13,25 +13,25 @@
         "tamanoTitulo": 35,
         "tamanoDescripcion": 20
     },
-    "mapa": "recursos/mapas/mapa_cea109633b.png",
+    "mapa": "recursos/mapas/1797199535692_e5688dce17a5.jpg",
     "puntos": [
         {
             "id": "f2439510-a334-402b-8907-939c6ec5e401",
-            "nombre": "Parque Principal",
-            "x": 9.476825109074909,
-            "y": 0.4450935391890952,
+            "nombre": "Taita Chiles",
+            "x": 30.716242650558147,
+            "y": 23.48551245589667,
             "color": "#333333",
             "tamano": 25,
             "descripcion": "Este lugar representa un espacio de encuentro cultural y social para los habitantes del territorio.",
-            "imagen": "recursos/imagenes/ChatGPT_Image_17_sept_2026_08_52_13_p.m_3fc7d6a99cfc.png",
+            "imagen": "recursos/imagenes/191183_35900858f09a.png",
             "audio": "recursos/audios/sample-3s_99c7c6be9cfb.mp3",
             "video": "recursos/videos/file_example_MP4_480_1_5MG_c04fc514ba06.mp4"
         },
         {
             "id": "dec19305-9360-493f-896c-50a2a2fc628f",
             "nombre": "Punto 2",
-            "x": 78.93473904467258,
-            "y": 52.374991306766816,
+            "x": 57.26186400234275,
+            "y": 66.33888155931686,
             "color": "#333333",
             "tamano": 26,
             "descripcion": "",
