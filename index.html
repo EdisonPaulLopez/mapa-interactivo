@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explora nuestro mapa interactivo">
+
+    <title>Mapa interactivo</title>
+
+    <link rel="stylesheet"
+          href="./espectador.css">
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <header class="barra-publica">
+
+        <div class="marca-publica">
+
+            <span class="logo-publico">M</span>
+
+            <span id="nombreProyectoPublico">
+
+                Mapa interactivo
+
+            </span>
+
+        </div>
+
+        <button id="btnPantallaCompleta"
+                class="btn-pantalla">
+
+            ⛶ Pantalla completa
+
+        </button>
+
+    </header>
+
+
+    <!-- AREA PRINCIPAL -->
+
+    <main class="area-publica">
+
+        <div id="estadoProyecto"
+             class="estado-proyecto"
+             role="status">
+
+            Cargando proyecto interactivo...
+
+        </div>
+
+        <section id="lienzoPublico"
+                 class="lienzo-publico"
+                 hidden>
+
+            <!-- PRESENTACION -->
+
+            <aside id="presentacionPublica"
+                   class="presentacion-publica">
+
+                <h1 id="tituloPublico"></h1>
+
+                <p id="descripcionPublica"></p>
+
+            </aside>
+
+
+            <!-- MAPA INTERACTIVO -->
+
+            <div class="contenedor-mapa-publico"
+                 id="contenedorMapaPublico">
+
+                <div id="superficiePublica"
+                     class="superficie-publica">
+
+                    <img id="imagenMapaPublico"
+                         alt="Mapa interactivo"
+                         draggable="false">
+
+                    <div id="capaPuntosPublica">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <p id="instruccionPublica"
+           class="instruccion-publica"
+           hidden>
+
+            Selecciona un punto del mapa
+            para explorar su contenido.
+
+        </p>
+
+    </main>
+
+
+    <!-- VENTANA EMERGENTE -->
+
+    <dialog id="ventanaPublica"
+            class="ventana-publica"
+            aria-labelledby="tituloVentanaPublica">
+
+        <div class="contenido-ventana">
+
+            <header class="cabecera-ventana">
+
+                <h2 id="tituloVentanaPublica">
+
+                    Punto interactivo
+
+                </h2>
+
+                <button id="btnCerrarPublico"
+                        class="cerrar-publico"
+                        aria-label="Cerrar ventana">
+
+                    ×
+
+                </button>
+
+            </header>
+
+
+            <div class="cuerpo-ventana">
+
+                <!-- IMAGEN -->
+
+                <section id="seccionImagenPublica"
+                         hidden>
+
+                    <img id="imagenPublica"
+                         alt="Imagen del punto">
+
+                </section>
+
+
+                <!-- DESCRIPCION -->
+
+                <p id="descripcionVentanaPublica">
+
+                </p>
+
+
+                <!-- AUDIO -->
+
+                <section id="seccionAudioPublica"
+                         class="seccion-multimedia"
+                         hidden>
+
+                    <h3>♫ Audio</h3>
+
+                    <audio id="audioPublico"
+                           controls
+                           preload="metadata">
+
+                    </audio>
+
+                </section>
+
+
+                <!-- VIDEO -->
+
+                <section id="seccionVideoPublica"
+                         class="seccion-multimedia"
+                         hidden>
+
+                    <h3>▷ Video</h3>
+
+                    <video id="videoPublico"
+                           controls
+                           playsinline
+                           preload="metadata">
+
+                    </video>
+
+                </section>
+
+                <p id="errorMultimediaPublico"
+                   class="error-multimedia"
+                   role="status"
+                   hidden>
+                </p>
+
+            </div>
+
+
+            <footer class="pie-ventana">
+
+                <button id="btnCerrarInferiorPublico"
+                        class="btn-cerrar-inferior">
+
+                    Cerrar
+
+                </button>
+
+            </footer>
+
+        </div>
+
+    </dialog>
+
+
+    <script src="./espectador.js"></script>
+
+</body>
+
+</html>

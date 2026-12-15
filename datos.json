@@ -1,0 +1,43 @@
+{
+    "version": 2,
+    "nombre": "Prueba",
+    "presentacion": {
+        "titulo": "RECORRIDO POR EL Prueba",
+        "descripcion": "Selecciona los puntos del mapa para explorar su contenido."
+    },
+    "configuracion": {
+        "colorLienzo": "#e9dbc3",
+        "colorPresentacion": "#d9ebc7",
+        "colorTitulo": "#c44c1b",
+        "colorDescripcion": "#485b3d",
+        "tamanoTitulo": 29,
+        "tamanoDescripcion": 17
+    },
+    "mapa": "recursos/mapas/mapa_cea109633b.png",
+    "puntos": [
+        {
+            "id": "f2439510-a334-402b-8907-939c6ec5e401",
+            "nombre": "Parque Principal",
+            "x": 9.476825109074909,
+            "y": 0.4450935391890952,
+            "color": "#333333",
+            "tamano": 25,
+            "descripcion": "Este lugar representa un espacio de encuentro cultural y social para los habitantes del territorio.",
+            "imagen": "recursos/imagenes/ChatGPT_Image_17_sept_2026_08_52_13_p.m_3fc7d6a99cfc.png",
+            "audio": "recursos/audios/sample-3s_99c7c6be9cfb.mp3",
+            "video": "recursos/videos/file_example_MP4_480_1_5MG_c04fc514ba06.mp4"
+        },
+        {
+            "id": "dec19305-9360-493f-896c-50a2a2fc628f",
+            "nombre": "Punto 2",
+            "x": 78.93473904467258,
+            "y": 52.374991306766816,
+            "color": "#333333",
+            "tamano": 26,
+            "descripcion": "",
+            "imagen": null,
+            "audio": null,
+            "video": null
+        }
+    ]
+}
