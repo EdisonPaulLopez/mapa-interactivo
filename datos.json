@@ -1,17 +1,17 @@
 {
     "version": 2,
-    "nombre": "Prueba000",
+    "nombre": "MAPEANDO VOCES",
     "presentacion": {
-        "titulo": "RECORRIDO POR EL Prueba",
-        "descripcion": "Selecciona los puntos del mapa para explorar su contenido."
+        "titulo": "VOCES     DE MI TERRITORIO",
+        "descripcion": "Recorriendo el territorio, mapeando voces y guardando memoria."
     },
     "configuracion": {
-        "colorLienzo": "#e9dbc3",
-        "colorPresentacion": "#d9ebc7",
-        "colorTitulo": "#c44c1b",
-        "colorDescripcion": "#485b3d",
-        "tamanoTitulo": 29,
-        "tamanoDescripcion": 17
+        "colorLienzo": "#70ea57",
+        "colorPresentacion": "#cbf5bc",
+        "colorTitulo": "#000000",
+        "colorDescripcion": "#000000",
+        "tamanoTitulo": 35,
+        "tamanoDescripcion": 20
     },
     "mapa": "recursos/mapas/mapa_cea109633b.png",
     "puntos": [
