@@ -37,7 +37,7 @@
             "descripcion": "",
             "imagen": null,
             "audio": "recursos/audios/LA-MOLEDORA_524669afc00f.mp3",
-            "video": null
+            "video": "recursos/videos/Presentacion_paramo_80273202c035.mp4"
         },
         {
             "id": "c8de09c3-5287-497e-a6fb-1f374aae5d75",
@@ -58,10 +58,10 @@
             "y": 42.14803905525554,
             "color": "#333333",
             "tamano": 20,
-            "descripcion": "",
-            "imagen": null,
+            "descripcion": "Un lugar donde estan todos los remedios para las enfermedades del cuerpo y del espíritu.\nNuestro Taita Juan Chiles lo encantó para que solo quien tiene buen corazón pueda entrar en él y que no lo destruyan por ambición.",
+            "imagen": "recursos/imagenes/WhatsApp_Image_2026-12-15_at_4.25.52_PM_a3db50dbcb3e.jpeg",
             "audio": "recursos/audios/EL-JARDIN-DE-LOS-REMEDIOS_ecde396471d3.mp3",
-            "video": null
+            "video": "recursos/videos/El_jardin_de_los_remedios_audio_suave_2d2ed75f4e7e.mp4"
         },
         {
             "id": "4ae55dde-3015-498a-b663-2746ce2c693e",
