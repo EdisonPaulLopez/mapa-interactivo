@@ -22,7 +22,7 @@
             "y": 26.62738776272043,
             "color": "#333333",
             "tamano": 20,
-            "descripcion": "Este lugar representa un espacio de encuentro cultural y social para los habitantes del territorio.",
+            "descripcion": "El Taita Juan Chiles, el guardian de nuestro territorio, el cuida nuestros páramos, nuestros ríos, nuestra naturaleza. \nSi alguien entra a molestarlo hace temblar la tierra. De él depende nuestra armonía y por el recordamos quienes somos y de donde venimos.",
             "imagen": "recursos/imagenes/WhatsApp_Image_2026-12-15_at_4.43.18_PM_1_889b5c26a2a4.jpeg",
             "audio": "recursos/audios/MITOLOGIA-JUAN-CHILES_23b22d28cd9e.mp3",
             "video": null
@@ -46,10 +46,10 @@
             "y": 59.6029018709431,
             "color": "#333333",
             "tamano": 20,
-            "descripcion": "",
-            "imagen": null,
+            "descripcion": "La mama Graciana Yaguarana dijo: a mis hijos de Chiles les dejo mis ojos para que vivan de ellos, son fuente de calor en medio del páramo, son fuente vida y salud, sus aguas medicinales curan enfermedades y recargan de buenas energías a quienes se sumergen en ellas.",
+            "imagen": "recursos/imagenes/WhatsApp_Image_2026-12-15_at_5.29.48_PM_8c8ff5bac4b3.jpeg",
             "audio": "recursos/audios/LEYENDA_OJOS_DE_AGUA_f5eb722c7850.mp3",
-            "video": null
+            "video": "recursos/videos/LEYENDA20DE20AGUA_8d0d717a3e82.mp4"
         },
         {
             "id": "9cb628ac-77c2-4db6-b94e-607deefd5c07",
@@ -70,10 +70,10 @@
             "y": 62.04658266513936,
             "color": "#333333",
             "tamano": 20,
-            "descripcion": "",
-            "imagen": null,
+            "descripcion": "El Río Cardangan es símbolo de transformación, Juan Chiles con su Puntal nos dice que hay que fluir como el agua, sin miedo a dejar lo que pesa y llevar lo que sirve, a ser duros como la piedra, a defender nuestros derechos, nuestros valores y principios y no dejarnos llevar de otras culturas y bailar como la espuma, dejar una huella constante en nuestro paso.",
+            "imagen": "recursos/imagenes/WhatsApp_Image_2026-12-15_at_5.33.24_PM_3_73c4440fb981.jpeg",
             "audio": "recursos/audios/LEYENDA_DE_LOS_RIOS_7c4596a6d303.mp3",
-            "video": null
+            "video": "recursos/videos/LEYENDA_DE_LOS_RIOS_099da7ad7acd.mp4"
         },
         {
             "id": "373d0f8f-21d8-4052-bd3d-e1cb06650797",
@@ -82,10 +82,10 @@
             "y": 61.697485408825614,
             "color": "#333333",
             "tamano": 20,
-            "descripcion": "",
-            "imagen": null,
+            "descripcion": "El Río Manguazpud nace del Taita Chiles, recorre el páramo, la montaña y la neblina para darnos vida y alimento.\nJuan Chiles nos dejó esta enseñanza: Sean como el agua, la piedra y la espuma.\nSean como el Río.",
+            "imagen": "recursos/imagenes/RIO_ARTEZON_7d002e3cf0d7.jpg",
             "audio": "recursos/audios/LEYENDA_DE_LOS_RIOS_6124f389cff8.mp3",
-            "video": null
+            "video": "recursos/videos/LEYENDA_DE_LOS_RIOS_2_fc7757cb15e8.mp4"
         }
     ]
 }
