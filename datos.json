@@ -23,7 +23,7 @@
             "color": "#333333",
             "tamano": 20,
             "descripcion": "Este lugar representa un espacio de encuentro cultural y social para los habitantes del territorio.",
-            "imagen": null,
+            "imagen": "recursos/imagenes/WhatsApp_Image_2026-12-15_at_4.43.18_PM_1_889b5c26a2a4.jpeg",
             "audio": "recursos/audios/MITOLOGIA-JUAN-CHILES_23b22d28cd9e.mp3",
             "video": null
         },
@@ -34,10 +34,10 @@
             "y": 30.032766902686735,
             "color": "#333333",
             "tamano": 20,
-            "descripcion": "",
-            "imagen": null,
+            "descripcion": "Dicen que la Moledora tiró aquí todos los huesos de los que se comía, por esa razón es brava, no se la puede tocar porque se encrespa, se llena de neblina y entunda al de malas intenciones hasta que pierda la vida.",
+            "imagen": "recursos/imagenes/WhatsApp_Image_2026-12-15_at_4.43.18_PM_a5c87a4cfc55.jpeg",
             "audio": "recursos/audios/LA-MOLEDORA_524669afc00f.mp3",
-            "video": "recursos/videos/Presentacion_paramo_80273202c035.mp4"
+            "video": "recursos/videos/LA-MOLEDORA_28495d6bddd8.mp4"
         },
         {
             "id": "c8de09c3-5287-497e-a6fb-1f374aae5d75",
