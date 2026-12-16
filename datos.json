@@ -13,13 +13,13 @@
         "tamanoTitulo": 35,
         "tamanoDescripcion": 20
     },
-    "mapa": "recursos/mapas/1797199535692_9816c073cc2d.jpg",
+    "mapa": "recursos/mapas/1797199535692_478ae0e55d94.jpg",
     "puntos": [
         {
             "id": "f2439510-a334-402b-8907-939c6ec5e401",
             "nombre": "Taita Chiles",
-            "x": 24.206042071571282,
-            "y": 24.448187451406103,
+            "x": 23.77240835654994,
+            "y": 26.38406161958517,
             "color": "#333333",
             "tamano": 20,
             "descripcion": "El Taita Juan Chiles, el guardian de nuestro territorio, el cuida nuestros páramos, nuestros ríos, nuestra naturaleza. \nSi alguien entra a molestarlo hace temblar la tierra. De él depende nuestra armonía y por el recordamos quienes somos y de donde venimos.",
@@ -30,8 +30,8 @@
         {
             "id": "dec19305-9360-493f-896c-50a2a2fc628f",
             "nombre": "Laguna del Colorado",
-            "x": 42.96610454069296,
-            "y": 27.542252261184643,
+            "x": 42.532470825671616,
+            "y": 31.690554050139788,
             "color": "#333333",
             "tamano": 20,
             "descripcion": "Dicen que la Moledora tiró aquí todos los huesos de los que se comía, por esa razón es brava, no se la puede tocar porque se encrespa, se llena de neblina y entunda al de malas intenciones hasta que pierda la vida.",
@@ -42,8 +42,8 @@
         {
             "id": "c8de09c3-5287-497e-a6fb-1f374aae5d75",
             "nombre": "Ojos de Agua \"Graciana Yaguarana\"",
-            "x": 38.37271327793709,
-            "y": 53.37661526718787,
+            "x": 35.33727727278769,
+            "y": 56.41870324575498,
             "color": "#333333",
             "tamano": 20,
             "descripcion": "La mama Graciana Yaguarana dijo: a mis hijos de Chiles les dejo mis ojos para que vivan de ellos, son fuente de calor en medio del páramo, son fuente vida y salud, sus aguas medicinales curan enfermedades y recargan de buenas energías a quienes se sumergen en ellas.",
@@ -54,8 +54,8 @@
         {
             "id": "9cb628ac-77c2-4db6-b94e-607deefd5c07",
             "nombre": "Jardín Botánico \"Juan Chiles\"",
-            "x": 39.26464247849401,
-            "y": 38.4122670930024,
+            "x": 36.66284018836595,
+            "y": 39.79503435598745,
             "color": "#333333",
             "tamano": 20,
             "descripcion": "Un lugar donde estan todos los remedios para las enfermedades del cuerpo y del espíritu.\nNuestro Taita Juan Chiles lo encantó para que solo quien tiene buen corazón pueda entrar en él y que no lo destruyan por ambición.",
@@ -66,8 +66,8 @@
         {
             "id": "4ae55dde-3015-498a-b663-2746ce2c693e",
             "nombre": "Río Cardangán",
-            "x": 57.278142962491515,
-            "y": 59.24475369344951,
+            "x": 56.6276923899595,
+            "y": 63.946162387598676,
             "color": "#333333",
             "tamano": 20,
             "descripcion": "El Río Cardangan es símbolo de transformación, Juan Chiles con su Puntal nos dice que hay que fluir como el agua, sin miedo a dejar lo que pesa y llevar lo que sirve, a ser duros como la piedra, a defender nuestros derechos, nuestros valores y principios y no dejarnos llevar de otras culturas y bailar como la espuma, dejar una huella constante en nuestro paso.",
@@ -78,8 +78,8 @@
         {
             "id": "373d0f8f-21d8-4052-bd3d-e1cb06650797",
             "nombre": "Río Manguazpud",
-            "x": 73.13269400854395,
-            "y": 57.02777045600919,
+            "x": 71.83179286347992,
+            "y": 60.34641188717331,
             "color": "#333333",
             "tamano": 20,
             "descripcion": "El Río Manguazpud nace del Taita Chiles, recorre el páramo, la montaña y la neblina para darnos vida y alimento.\nJuan Chiles nos dejó esta enseñanza: Sean como el agua, la piedra y la espuma.\nSean como el Río.",
